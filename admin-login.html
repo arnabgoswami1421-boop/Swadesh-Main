@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Admin Login | Swadesh Software</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="login-body has-site-nav" data-page="admin">
+  <nav class="navbar" id="siteNavbar">
+    <a href="index.html" class="logo">Swadesh Software</a>
+    <button class="nav-toggle" type="button" aria-label="Menu">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html" data-nav="home">Home</a></li>
+      <li><a href="index.html#products" data-nav="products">Products</a></li>
+      <li><a href="index.html#features" data-nav="features">Features</a></li>
+      <li><a href="gym.html" data-nav="gym">Gym System</a></li>
+      <li><a href="templates.html" data-nav="templates">Templates</a></li>
+      <li><a href="admin-login.html" data-nav="admin">Admin</a></li>
+    </ul>
+  </nav>
+  <div class="login-wrapper">
+    <div class="login-card">
+      <h1>Gym Admin Portal</h1>
+      <p class="subtitle">Sign in to manage members, staff, billing & AI tools</p>
+      <div id="loginError" class="login-error"></div>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" value="admin@swadeshsoftware.com" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" value="admin123" required>
+        </div>
+        <button type="submit" class="btn-dash btn-dash-primary" style="width:100%;padding:1rem;">Login to Dashboard</button>
+      </form>
+      <p style="margin-top:1.5rem;text-align:center;color:#64748b;font-size:0.85rem;">
+        <a href="index.html" style="color:#06b6d4;">← Back to Swadesh Software</a>
+      </p>
+    </div>
+  </div>
+  <script src="js/site-nav.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
